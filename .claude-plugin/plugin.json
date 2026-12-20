@@ -5,6 +5,6 @@
   "author": {
     "name": "nagisanzenin"
   },
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "keywords": ["software-engineer", "backend", "clean-architecture", "services", "debugging"]
 }

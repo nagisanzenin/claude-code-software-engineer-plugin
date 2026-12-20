@@ -19,4 +19,4 @@ Production-grade service implementation with clean architecture, payment integra
 
 ## License
 
-MIT
+[MITNC-1.0](LICENSE)
